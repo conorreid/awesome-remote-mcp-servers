@@ -3756,6 +3756,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Thai Legal](https://legaltech.in.th) `https://mcp.legaltech.in.th/mcp`
   [![Thai Legal MCP connector](https://glama.ai/mcp/connectors/th.in.legaltech/thai-legal/badges/score.svg)](https://glama.ai/mcp/connectors/th.in.legaltech/thai-legal)
   🔐 - Search Thai statutes, Royal Gazette, Council of State opinions and Supreme Court rulings, with verifiable citations.
+- [Trunkwatch](https://trunkwatch.feraldaemon.com/mcp-server) `https://trunkwatch.feraldaemon.com/mcp`
+  [![Trunkwatch MCP connector](https://glama.ai/mcp/connectors/com.feraldaemon/trunkwatch/badges/score.svg)](https://glama.ai/mcp/connectors/com.feraldaemon/trunkwatch)
+  🔓 - Check FCC Robocall Mitigation Database filings by FRN, RMD number or name, with the file's date.
 
 - [UK Legislation Changes](https://uk-legal-changes.pages.dev) `https://uk-legal-changes.pages.dev/mcp`
   [![UK Legislation Changes MCP connector](https://glama.ai/mcp/connectors/io.github.busybusybussiness/uk-legislation-changes/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.busybusybussiness/uk-legislation-changes)
